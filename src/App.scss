@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    background-color: rgb(224, 164, 184);
+
+    .container {
+        margin: 30px 70px;
+        // border: 2px solid black;
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 100px;
+            background-color: white;
+            position: relative;
+            z-index: 20;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+            overflow: hidden;
+
+            .circle {
+                width: 500px;
+                height: 500px;
+                border-radius: 50%;
+                background-color: #701241;
+                position: absolute;
+                left: -273px;
+                top: -400px;
+                z-index: -10;
+            }
+
+            .logoName {
+                font-size: 24px;
+                font-weight: bolder;
+                font-family: sans-serif;
+
+                .halfOfTheName {
+                    color: rgb(226, 14, 120);
+                }
+            }
+
+            ul {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                width: 30%;
+
+                li {
+                    a {
+                        color: black;
+                        font-size: 18px;
+                        font-weight: bold;
+                        font-family: monospace;
+                    }
+                }
+            }
+
+            .signUpBtn {
+                background-color: white;
+                padding: 10px 15px;
+                border: 1px solid rgb(110, 110, 110);
+                border-radius: 20px;
+                cursor: pointer;
+                font-weight: bold;
+            }
+        }
+
+        .bottomWrapper {
+            display: flex;
+            height: calc(100vh - 140px);
+            
+
+
+
+            // background-color: white;
+            .left {
+                background-color: white;
+                width: 50%;
+                display: flex;
+                justify-content: center;
+                align-items: start;
+                flex-direction: column;
+                gap: 100px;
+                padding-inline: 60px 30px;
+
+
+
+                .textBox {
+
+                    .headerName {
+                        font-size: 100px;
+                        margin-bottom: 80px;
+                        font-family: sans-serif;
+                        color: gray;
+
+                        span {
+                            color: #f54ea2;
+                        }
+                    }
+
+                    .loremText {
+                        font-family: monospace;
+                        color: rgb(22, 22, 22);
+                        font-size: 16px;
+                    }
+
+
+                }
+
+                .buttonBox {
+                    display: flex;
+                    gap: 20px;
+
+                    .leftBtnLeft {
+                        padding: 10px 25px;
+                        background-color: #f05fa8;
+                        border: none;
+                        outline: none;
+                        border-radius: 5px;
+                        color: white;
+                        cursor: pointer;
+                    }
+
+                    .rightBtnRight {
+                        padding: 10px 25px;
+                        background-color: #ffffff;
+                        border: none;
+                        outline: none;
+                        border-radius: 5px;
+                        color: rgb(3, 3, 3);
+                        border: 2px solid #f05fa8;
+                        cursor: pointer;
+                    }
+                }
+            }
+
+            .right {
+                background-color: white;
+                width: 50%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                overflow: hidden;
+                z-index: 11;
+                position: relative;
+
+                .circle2 {
+                    width: 500px;
+                    height: 500px;
+                    border-radius: 50%;
+                    background-color: #701241;
+                    position: absolute;
+                    right: -200px;
+                    bottom: -200px;
+                    z-index: -20;
+                }
+            }
+        }
+    }
+}
